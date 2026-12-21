@@ -201,7 +201,7 @@ spendcap.register_model("groq-llama-4-70b", input_per_m=0.59, output_per_m=0.79)
 spendcap.load_pricing("my_prices.json")   # {"model": {"input": .., "output": .., "cached": ..}}
 ```
 
-> Note: Claude Sonnet 5 is listed at its introductory $2/$10 rate, which runs through 2026-08-31 ($3/$15 after).
+> Note: Claude Sonnet 5 is listed at $2/$10, its standard rate (re-checked 2026-12-21).
 
 Cache accounting mirrors the providers: Anthropic cache reads bill at the cached rate and cache writes at 1.25x input (`input_tokens` already excludes both); OpenAI `prompt_tokens` includes cached tokens, so spendcap splits them out.
 

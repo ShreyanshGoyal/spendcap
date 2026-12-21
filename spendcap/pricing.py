@@ -51,8 +51,8 @@ class ModelPrice:
 
 # ---------------------------------------------------------------------------
 # Built-in table (USD per 1M tokens): (input, output, cached_input)
-# Verified 2026-07-17. Sonnet 5 is introductory pricing through 2026-08-31;
-# standard pricing from 2026-09-01 is 3.00 / 15.00.
+# Verified 2026-07-17; claude-sonnet-5 re-checked 2026-12-21 (2.00 / 10.00 is its
+# standard rate; the planned move to 3.00 / 15.00 did not happen).
 # ---------------------------------------------------------------------------
 _BUILTIN: Dict[str, ModelPrice] = {
     # --- Anthropic (current) ---
